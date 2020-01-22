@@ -53,7 +53,9 @@ DC motors were the first form of motor widely used, as they could be powered fro
 
 5.	Beaker
 A beaker is generally a cylinder container with a flat bottom. Most also have a small spout (or "beak") to aid pouring, as shown in the picture. Beakers are available in a wide range of sizes, from one milliliter up to several liters. A beaker is distinguished from a flask by having straight rather than sloping sides. The exception to this definition is a slightly conical-sided beaker called a Philips beaker.
- 
+
+
+![](https://github.com/K-Division-2019-2020-Even/Repo-13/blob/master/expo8.png)
 
 6.	Burette clamp
 Burette clamp is a scientific equipment which used specifically to hold and secure a burette on a stand, so that a burette is fixed and more convenient for the experiment.[1] Burette clamps can be made with many materials such as plastic and cast iron. However, an iron clamp with a rubber knob to hold the burette are usually more durable. Usually burette clamps come in doubles, which means they can hold two burettes.
