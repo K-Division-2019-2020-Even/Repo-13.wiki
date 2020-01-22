@@ -65,6 +65,8 @@ Burette clamp is a scientific equipment which used specifically to hold and secu
  
 7.	Burette
 A burette (also buret) is a graduated glass tube with a tap at one end, for delivering known volumes of a liquid, especially in titrations. It is a long, graduated glass tube, with a stopcock at its lower end and a tapered capillary tube at the stopcock's outlet. The flow of liquid from the tube to the burette tip is controlled by the stopcock valve.
+
+![](https://github.com/K-Division-2019-2020-Even/Repo-13/blob/master/expo10.png)
  
 
 8.	Color sensor
