@@ -10,6 +10,8 @@ Titrating is done automatically without any manual help. It also refills the Bur
 ![](https://github.com/K-Division-2019-2020-Even/Repo-13/blob/master/expo.png)
 
 DIY Project
+
+![](https://github.com/K-Division-2019-2020-Even/Repo-13/blob/master/expo3.jpg)
  
 Materials required:
 Stand, pipette, burette, conical flask, oxalic acid, potassium permanganate solution.
