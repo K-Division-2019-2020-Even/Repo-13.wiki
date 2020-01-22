@@ -60,6 +60,8 @@ A beaker is generally a cylinder container with a flat bottom. Most also have a 
 6.	Burette clamp
 Burette clamp is a scientific equipment which used specifically to hold and secure a burette on a stand, so that a burette is fixed and more convenient for the experiment.[1] Burette clamps can be made with many materials such as plastic and cast iron. However, an iron clamp with a rubber knob to hold the burette are usually more durable. Usually burette clamps come in doubles, which means they can hold two burettes.
 
+![](https://github.com/K-Division-2019-2020-Even/Repo-13/blob/master/expo9.png)
+
  
 7.	Burette
 A burette (also buret) is a graduated glass tube with a tap at one end, for delivering known volumes of a liquid, especially in titrations. It is a long, graduated glass tube, with a stopcock at its lower end and a tapered capillary tube at the stopcock's outlet. The flow of liquid from the tube to the burette tip is controlled by the stopcock valve.
