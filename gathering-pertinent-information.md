@@ -79,6 +79,8 @@ The Color Sensor is a complete color detector. It consists of a TAOS TCS3200 RGB
 
 9.	LCD display
 LCD (Liquid Crystal Display) is a type of flat panel display which uses liquid crystals in its primary form of operation. LEDs have a large and varying set of use cases for consumers and businesses, as they can be commonly found in smartphones, televisions, computer monitors and instrument panels.
+
+![](https://github.com/K-Division-2019-2020-Even/Repo-13/blob/master/expo12.png)
  
 
 
