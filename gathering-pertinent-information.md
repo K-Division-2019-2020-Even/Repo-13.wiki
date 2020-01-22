@@ -30,6 +30,10 @@ The word "uno" means "one" in Italian and was chosen to mark the initial release
 A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration. It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.
 Servomotors are not a specific class of motor, although the term servomotor is often used to refer to a motor suitable for use in a closed-loop control system.
 Servomotors are used in applications such as robotics, CNC machinery or automated manufacturing.
+
+
+
+![](https://github.com/K-Division-2019-2020-Even/Repo-13/blob/master/expo5.png)
  
 
 3.	Jumper wire
