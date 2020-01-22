@@ -71,6 +71,9 @@ A burette (also buret) is a graduated glass tube with a tap at one end, for deli
 
 8.	Color sensor
 The Color Sensor is a complete color detector. It consists of a TAOS TCS3200 RGB sensor chip and 4 white LEDs. It can detect and measure a nearly limitless range of visible colors to a certain degree.
+
+
+![](https://github.com/K-Division-2019-2020-Even/Repo-13/blob/master/expo11.png)
  
 
 
