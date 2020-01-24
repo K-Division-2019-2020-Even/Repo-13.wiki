@@ -6,7 +6,7 @@ A pharmaceutical company handles many analytical tests everyday. Titration is a 
 |:---:|:---:|:---:|:---:|
 |1|Do you want it to be portable or fixed?|It should be portable.|Objective|
 |2|Should the device run on ac supply or battery?|battery|objective|
-|3|Should it automatically measure volume?|yes|function|
+|3|Should it be user friendly?|Yes|Objective|
 |4|What should be the height?|<1m|constraint|
 |5|What is your budget?|Rs.3000|constraint|
 |6|Should it sense colour?|Yes|function|
@@ -33,7 +33,18 @@ Design a semiautomatic titration robot which should be portable and runs on batt
 |4|Height of the device should be < 1m|
 ### Problem definition version 1.2:>
 Design a semiautomatic titrating robot within the cost of Rs. 3000 and the rate of falling of titrant should be fast initially and the slow down . It should be able to run for minimum of 3 hours and its size should be as small as possible.
-##  1.4 
+##  1.4 Identifying the functions
+|Sl.no|Function|
+|:---:|:---:|
+|1|Switch the cock on and off automatically.|
+|2|Falling of titrant drop by drop|
+|3|Sense the colour after it changes|
+|4|Indicate the completion of the process.|
+|5|It should automatically shake the beaker.|
+### Problem definition version 1.3:>
+Design a semiautomatic titrating robot which should switch the cock on and off automatically and the titrant should fall drop by drop. It should sense and indicate the colour change and shake the beaker automatically and then inducate the completion of the process.
+## Final version of our Problem Definition:>
+Design an automatic titrating machine which is user friendly and portable. It should be able to titrate different pairs of acids and bases and should be cost efficient and should be able to control the rate of titration.It should indicate end of titration process after sensing the proper shade of colour.It should be able to stir the contents with size as small as possible.
 
 
 
