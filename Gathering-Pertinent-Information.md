@@ -77,10 +77,7 @@ The Color Sensor is a complete color detector. It consists of a TAOS TCS3200 RGB
  
 
 
-## 9.	LCD display
-LCD (Liquid Crystal Display) is a type of flat panel display which uses liquid crystals in its primary form of operation. LEDs have a large and varying set of use cases for consumers and businesses, as they can be commonly found in smartphones, televisions, computer monitors and instrument panels.
 
-![](https://github.com/K-Division-2019-2020-Even/Repo-13/blob/master/expo12.png)
 
 
 
@@ -97,7 +94,7 @@ Sl.no.|	Componentsor parts used| Mechanism/Working principle	|Links|
 |3.|Jumper wire|Which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering.|http://blog.sparkfuneducation.com/what-is-jumper-wire|
 |4.|DC motor|A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy.|https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html|
 |5.|Color sensor|It can detect and measure a nearly limitless range of visible colors to a certain degree.|https://www.elprocus.com/color-sensor-working-and-applications/|
-|6.|LCD display|Liquid crystal displays are super-thin technology display screen that are generally used in laptop computer screen, TVs, cell phones and portable video games.|https://www.elprocus.com/ever-wondered-lcd-works/|
+
 
 
 # Cost estimations
@@ -108,10 +105,9 @@ Sl.no.|	Componentsor parts used| Mechanism/Working principle	|Links|
 |3.|Jumper wires|30|
 |4.|3 DC motor|100|
 |5.|Color sensor|300|
-|6.|LCD display|200|
-|7.|Beaker|450|
-|8.|Burette clamp|540|
-|9.|Burette|600|
+|6.|Beaker|450|
+|7.|Burette clamp|540|
+|8.|Burette|600|
 
 # References:
 1.	https://lavallab.com/products/water-analysis/automatic-titration-system/
