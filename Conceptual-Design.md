@@ -13,3 +13,7 @@
 |10|It should indicate color change |
 |11|It should indicate process completion|
 
+# Function Tree
+
+![](https://github.com/K-Division-2019-2020-Even/Repo-13/blob/master/Exploration%20Flowchat.jpg)
+
