@@ -12,3 +12,4 @@
 |9|It should sense the color change  |
 |10|It should indicate color change |
 |11|It should indicate process completion|
+
