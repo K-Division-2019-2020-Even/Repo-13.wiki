@@ -38,15 +38,16 @@ Design a semiautomatic titrating robot within the cost of Rs. 3000 and the rate 
 ##  1.4 Identifying the functions
 |Sl.no|Function|
 |:---:|:---:|
-|1|Switch the cock on and off automatically.|
-|2|Falling of titrant drop by drop|
-|3|Sense the colour after it changes|
-|4|Indicate the completion of the process.|
-|5|It should automatically shake the beaker.|
+|1|sense the beaker.|
+|2|Switch the cock on and off automatically.|
+|3|Falling of titrant drop by drop|
+|4|Sense the colour after it changes|
+|5|Indicate the completion of the process.|
+|6|It should automatically shake the beaker.|
 ### Problem definition version 1.3:>
 Design a semiautomatic titrating robot which should switch the cock on and off automatically and the titrant should fall drop by drop. It should sense and indicate the colour change and shake the beaker automatically and then indicate the completion of the process.
 ## Final version of our Problem Definition:>
-Design an automatic titrating machine which is user friendly,portable and work on battery.It should be able to titrate different pairs of acids and bases and the size of the apparatus should be as small as possible.Budget is 3000.Rate of falling of the titrant should be fast initially and then should slow down after a particular value.It should run for minimum of 3 hours and height of the device should be less than 1m. It should be able to switch the cock on and off automatically and the titrant should fall drop by drop. It should sense and indicate the color change and shake the beaker automatically and then indicate the completion of the process.
+Design an automatic titrating machine which is user friendly,portable and work on battery.It should sense the presence of beaker first of all when it is switched on.It should be able to titrate different pairs of acids and bases and the size of the apparatus should be as small as possible.Budget is 3000.Rate of falling of the titrant should be fast initially and then should slow down after a particular value.It should run for minimum of 3 hours and height of the device should be less than 1m. It should be able to switch the cock on and off automatically and the titrant should fall drop by drop. It should sense and indicate the color change and shake the beaker automatically and then indicate the completion of the process.
 
 
 
